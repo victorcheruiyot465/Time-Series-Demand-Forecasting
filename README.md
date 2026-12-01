@@ -43,3 +43,8 @@ tests/            # data and feature checks
 - A real deployment should use rolling-origin backtesting and compare multiple forecast horizons.
 - External drivers (promotions, holidays, price, stock-outs, weather) should be included only when available at forecast time.
 - Prediction intervals and forecast reconciliation may be needed for operational planning.
+
+
+## Interactive dashboard
+
+Start the local dashboard with `streamlit run app.py` after installing `requirements.txt`. The dashboard uses the existing project workflow and clearly labels sample data and model limitations.
